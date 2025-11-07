@@ -29,8 +29,8 @@ jobs:
       - name: Build and Push Backend Image
         uses: docker/build-push-action@v6
         with:
-          context: ./springbootexamapp
-          file: ./springbootexamapp/backend.Dockerfile
+          context: ./springbootexamproject
+          file: ./springbootexamproject/backend.Dockerfile
           push: true
           tags: ${{ secrets.DOCKER_USERNAME }}/ansible-labexam-backend:latest
 
